@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+body.light-mode{
+    background-image: linear-gradient(135deg, #acb6e5 10%, #86fde8 100%);
+    color:#000000;
+}
+
+body.dark-mode{
+    background-image: linear-gradient(135deg, #071952 10%, #088395 100%);
+    color:white;
+}
+
+.navbar{
+    background:transparent !important;
+}
+
+.navbar-brand{
+    color:inherit !important;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero-image{
+    width:100%;
+    max-width:650px;
+    border-radius: 10px;
+}
+
+.theme-btn{
+    width:48px;
+    height:48px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    transition:.3s;
+}
+
+body.light-mode .theme-btn{
+    background:white;
+    color:#000000;
+    box-shadow:0 6px 20px rgba(0,0,0,.15);
+}
+
+body.dark-mode .theme-btn{
+    background:rgba(255,255,255,.15);
+    color:white;
+    backdrop-filter:blur(10px);
+}
+
+
+body.light-mode .btn-outline-dark{
+
+    color:#fcfbfb;
+    border:2px solid #fdfdfd;
+    text-align: center;
+}
+
+body.light-mode .btn-outline-dark:hover{
+
+    background:#f8f7f7;
+    color:white;
+}
+
+body.dark-mode .btn-outline-dark{
+
+    color:white;
+    border:2px solid white;
+}
+
+body.dark-mode .btn-outline-dark:hover{
+
+    background:white;
+    color:#10254d;
+}
+
+body.light-mode .card{
+    background-image: linear-gradient(to bottom, #acb6e5 10%, #86fde8 100%);
+}
+
+
+body.dark-mode .card{
+    background-image: linear-gradient(to bottom, #071952 10%, #088395 100%);
+    color: white;
+}

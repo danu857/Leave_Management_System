@@ -1,0 +1,289 @@
+{
+  "employees": [
+    {
+      "employeeId": "MIT001",
+      "employeeName": "Priya R",
+      "department": "IT",
+      "dateOfJoin": "2010-05-27",
+      "email": "priya@gmail.com",
+      "password": "@Priya123",
+      "role": "Manager",
+      "id": "cZxwRlQgU68"
+    },
+    {
+      "employeeId": "MHR002",
+      "employeeName": "Indra K",
+      "department": "HR",
+      "dateOfJoin": "2013-06-23",
+      "email": "indra@gmail.com",
+      "password": "@Indra123",
+      "role": "Manager",
+      "id": "08S28jFWh6A"
+    },
+    {
+      "employeeId": "MF003",
+      "employeeName": "Dhanajeyan C",
+      "department": "Finance",
+      "dateOfJoin": "2018-12-12",
+      "email": "dhanajeyan@gmail.com",
+      "password": "@Dhanajeyan123",
+      "role": "Manager",
+      "id": "0x0a7-TaaVU"
+    },
+    {
+      "employeeId": "IT001",
+      "employeeName": "Danusree K S",
+      "department": "IT",
+      "dateOfJoin": "2026-03-16",
+      "designation": "Trainee",
+      "email": "danu@gmail.com",
+      "password": "@Danu2605",
+      "role": "Employee",
+      "id": "ua4qxmnBaZQ"
+    },
+    {
+      "employeeId": "HR001",
+      "employeeName": "Sindhuja S",
+      "department": "HR",
+      "dateOfJoin": "2026-03-16",
+      "designation": "Trainee",
+      "email": "sindhu@gmail.com",
+      "password": "@Sindhu123",
+      "role": "Employee",
+      "id": "uuKPHRNdx_g"
+    },
+    {
+      "employeeId": "F001",
+      "employeeName": "Devasree K",
+      "department": "Finance",
+      "dateOfJoin": "2026-03-16",
+      "designation": "Trainee",
+      "email": "devasree@gmail.com",
+      "password": "@Deva123",
+      "role": "Employee",
+      "id": "yGaBmW0zPso"
+    },
+    {
+      "employeeId": "F002",
+      "employeeName": "Karthik",
+      "department": "Finance",
+      "dateOfJoin": "2022-06-26",
+      "designation": "Accountant",
+      "email": "karthik@gmail.com",
+      "password": "@Karthik123",
+      "role": "Employee",
+      "id": "tIz_-wRpzu0"
+    },
+    {
+      "employeeId": "IT002",
+      "employeeName": "Hari",
+      "department": "IT",
+      "dateOfJoin": "2025-09-05",
+      "designation": "Developer",
+      "email": "hari@gmail.com",
+      "password": "@Hari123",
+      "role": "Employee",
+      "id": "Kdum2M__QKU"
+    },
+    {
+      "employeeId": "HR002",
+      "employeeName": "Arun",
+      "department": "HR",
+      "dateOfJoin": "2022-09-05",
+      "designation": "HR Coordinator",
+      "email": "arun@gmail.com",
+      "password": "@Arun123",
+      "role": "Employee",
+      "id": "qia5ZAGgtBk"
+    },
+    {
+      "employeeId": "IT003",
+      "employeeName": "Prasad",
+      "department": "IT",
+      "dateOfJoin": "2023-06-23",
+      "designation": "Developer",
+      "email": "prasad@gmail.com",
+      "password": "@Prasad123",
+      "role": "Employee",
+      "id": "JFUxIjyuvng"
+    },
+    {
+      "employeeId": "HR003",
+      "employeeName": "Gokul",
+      "department": "HR",
+      "dateOfJoin": "2026-04-20",
+      "designation": "Trainee",
+      "email": "gokul@gmail.com",
+      "password": "@Gokul123",
+      "role": "Employee",
+      "id": "LiNL7A1E2O8"
+    },
+    {
+      "employeeId": "IT004",
+      "employeeName": "Arunthathi B",
+      "department": "IT",
+      "dateOfJoin": "2023-05-15",
+      "designation": "Developer",
+      "email": "arunthathi@gmail.com",
+      "password": "@Aru123",
+      "role": "Employee",
+      "id": "YYsSPedNZI0"
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": "WRPAOtNWUnI"
+    },
+    {
+      "employeeId": "IT001",
+      "employeeName": "Danusree K S",
+      "department": "IT",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-17",
+      "toDate": "2026-06-20",
+      "days": 4,
+      "reason": "abcd efgh ijkl mnop",
+      "status": "Rejected",
+      "id": "TjYU-hV3Cc0"
+    },
+    {
+      "employeeId": "F001",
+      "employeeName": "Devasree K",
+      "department": "Finance",
+      "leaveType": "Half Day",
+      "fromDate": "2026-06-18",
+      "toDate": "2026-06-18",
+      "days": 1,
+      "reason": "asdfgh ;lkjhj",
+      "status": "Approved",
+      "id": "rHBzsHQ2v9s"
+    },
+    {
+      "employeeId": "HR001",
+      "employeeName": "Sindhuja S",
+      "department": "HR",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-20",
+      "toDate": "2026-07-20",
+      "days": 31,
+      "reason": "wesdth ujkol ghik",
+      "status": "Approved",
+      "id": "0C5Wj66D44o"
+    },
+    {
+      "employeeId": "HR001",
+      "employeeName": "Sindhuja S",
+      "department": "HR",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-19",
+      "toDate": "2026-06-20",
+      "days": 2,
+      "reason": "sdfghj",
+      "status": "Rejected",
+      "id": "1_M54dugjB0"
+    },
+    {
+      "employeeId": "IT001",
+      "employeeName": "Danusree K S",
+      "department": "IT",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-18",
+      "toDate": "2026-06-20",
+      "days": 3,
+      "reason": "fglkjh,m uhhm",
+      "status": "Approved",
+      "id": "ktP9vKjXVK8"
+    },
+    {
+      "employeeId": "IT002",
+      "employeeName": "Hari",
+      "department": "IT",
+      "leaveType": "Sick Leave",
+      "fromDate": "2026-06-18",
+      "toDate": "2026-06-19",
+      "days": 2,
+      "reason": "Due to sickness",
+      "status": "Approved",
+      "id": "RJRvEmqtKZU"
+    },
+    {
+      "employeeId": "IT001",
+      "employeeName": "Danusree K S",
+      "department": "IT",
+      "leaveType": "Sick Leave",
+      "fromDate": "2026-06-18",
+      "toDate": "2026-06-20",
+      "days": 3,
+      "reason": "Due to sickness",
+      "status": "Approved",
+      "actionDate": "",
+      "id": "NTpdX1ZN1tE"
+    },
+    {
+      "employeeId": "IT003",
+      "employeeName": "Prasad",
+      "department": "IT",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-22",
+      "toDate": "2026-06-24",
+      "days": 3,
+      "reason": "Personal leave",
+      "status": "Approved",
+      "actionDate": "",
+      "id": "4ONDgFgrx74"
+    },
+    {
+      "employeeId": "IT004",
+      "employeeName": "Arunthathi B",
+      "department": "IT",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-22",
+      "toDate": "2026-06-23",
+      "days": 2,
+      "reason": "Personal Leave family function",
+      "status": "Approved",
+      "actionDate": "",
+      "id": "0rFr_Du6kag"
+    },
+    {
+      "employeeId": "F001",
+      "employeeName": "Devasree K",
+      "department": "Finance",
+      "leaveType": "Half Day",
+      "fromDate": "2026-06-19",
+      "toDate": "2026-06-19",
+      "days": 1,
+      "reason": "Personal",
+      "status": "Approved",
+      "actionDate": "2026-06-18",
+      "id": "1vTX3GdFXFw"
+    },
+    {
+      "employeeId": "F001",
+      "employeeName": "Devasree K",
+      "department": "Finance",
+      "leaveType": "Casual Leave",
+      "fromDate": "2026-06-25",
+      "toDate": "2026-06-26",
+      "days": 2,
+      "reason": "Family function",
+      "status": "Rejected",
+      "actionDate": "2026-06-18",
+      "id": "YAfhG8wDv7Y"
+    },
+    {
+      "employeeId": "IT001",
+      "employeeName": "Danusree K S",
+      "department": "IT",
+      "leaveType": "Half Day",
+      "fromDate": "2026-06-19",
+      "toDate": "2026-06-19",
+      "days": 1,
+      "reason": "personal",
+      "status": "Pending",
+      "actionDate": "",
+      "id": "z0uhFtIHCyU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

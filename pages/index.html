@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeaveMS</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/styles/index.css">
+</head>
+
+<body class="light-mode">
+
+<nav class="navbar navbar-expand-lg py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-1" href="#"><img src="/asserts/logo.png" height="70px" width="70px" class="me-2">LeaveMS</a>
+
+        <div class="ms-auto d-flex gap-2">
+
+            <button class="theme-btn" id="themeToggle">
+                <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+            </button>
+
+            <a href="/pages/login.html" class="btn btn-outline-dark py-2">Login</a>
+
+            <a href="/pages/register.html" class="btn btn-outline-dark py-2">Register</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold">User-Based Leave Management System</h1>
+                <p class="lead mt-4">
+                    Manage employee leave requests efficiently.
+                    Employees can apply for leave while department
+                    managers review and approve requests easily.
+                </p>
+            </div>
+
+            <div class="col-lg-6 text-center">
+                <img src="/asserts/img3.png"
+                     class="img-fluid hero-image"
+                     alt="Leave Management">
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="row justify-content-center gap-lg-0 gap-4 p-5">
+    <div class="col-lg-4 col-md-6">
+        <div class="card d-flex flex-column align-items-center text-center p-4 shadow-sm">
+            <h2>Approved</h2>
+            <p>an be able to view the approved status of leave</p>
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+        <div class="card d-flex flex-column align-items-center text-center p-4 shadow-sm">
+            <h2>Cancelled</h2>
+            <p>Can be able to view the cancelled status of leave</p>
+        </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+        <div class="card d-flex flex-column align-items-center text-center p-4 shadow-sm">
+            <h2>Pending</h2>
+            <p>Can be able to view the pending status of leave</p>
+        </div>
+    </div>
+</div>
+
+<script src="/javascript/index.js"></script>
+
+</body>
+</html>

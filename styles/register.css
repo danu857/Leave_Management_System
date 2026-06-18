@@ -1,0 +1,166 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    transition:0.4s;
+    overflow-x:hidden;
+}
+
+body.light-mode{
+    background-image: linear-gradient(135deg, #acb6e5 10%, #86fde8 100%);
+    color:#000000;
+}
+
+body.dark-mode{
+    background-image: linear-gradient(135deg, #071952 10%, #088395 100%);
+    color:#ffffff;
+}
+
+.navbar{
+    background:transparent !important;
+}
+
+.navbar-brand{
+    color:inherit !important;
+}
+
+.register-section{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px 0;
+}
+
+.register-card{
+    padding:35px;
+    border-radius:20px;
+    backdrop-filter:blur(12px);
+    transition:.4s;
+}
+
+body.light-mode .register-card{
+    background:rgba(255,255,255,0.9);
+    box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+body.dark-mode .register-card{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    box-shadow:0 15px 35px rgba(0,0,0,0.35);
+}
+
+.form-label{
+    font-weight:500;
+}
+
+.form-control,
+.form-select{
+    height:50px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+body.light-mode .form-control,
+body.light-mode .form-select{
+    background:#ffffff;
+    border:1px solid #d1d5db;
+    color:#111827;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.2);
+    color:white;
+}
+
+body.dark-mode .form-select option{
+    color:black;
+}
+
+.form-control:focus,
+.form-select:focus{
+    box-shadow:none;
+    border-color:#3b82f6;
+}
+
+.btn-primary{
+    background:#2563eb;
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.btn-primary:hover{
+    background:#000000;
+}
+
+body.light-mode .btn-outline-dark{
+    background-color:#000000;
+    color: #ffffff;
+    border:2px solid #000000;
+}
+
+body.light-mode .btn-outline-dark:hover{
+    background:#fbf9f9;
+    color:rgb(7, 3, 3);
+}
+
+body.dark-mode .btn-outline-dark{
+    color:white;
+    border:2px solid white;
+}
+
+body.dark-mode .btn-outline-dark:hover{
+    background:white;
+    color:#11294f;
+}
+
+.theme-btn{
+    width:48px;
+    height:48px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    transition:.3s;
+}
+
+body.light-mode .theme-btn{
+    background:white;
+    color:#000000;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+}
+
+body.dark-mode .theme-btn{
+    background:rgba(255,255,255,0.12);
+    color:white;
+}
+
+.error{
+    display:block;
+    min-height:18px;
+    margin-top:4px;
+    font-size:13px;
+}
+
+a{
+    text-decoration:none;
+}
+
+@media(max-width:768px){
+
+    .register-card{
+        padding:25px;
+    }
+
+    h2{
+        font-size:1.7rem;
+    }
+
+}
